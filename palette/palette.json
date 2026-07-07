@@ -1,0 +1,28 @@
+{
+  "default": {
+    "description": "Balanced palette for dark terminals",
+    "colors": {
+      "black": { "ansi": 30, "hex": "#1c1c1c" },
+      "red": { "ansi": 31, "hex": "#e05561" },
+      "green": { "ansi": 32, "hex": "#8cc265" },
+      "yellow": { "ansi": 33, "hex": "#d5b26b" },
+      "blue": { "ansi": 34, "hex": "#4aa5f0" },
+      "magenta": { "ansi": 35, "hex": "#c162de" },
+      "cyan": { "ansi": 36, "hex": "#42b3c2" },
+      "white": { "ansi": 37, "hex": "#d7dae0" }
+    }
+  },
+  "nginx": {
+    "description": "Status focused palette for nginx access logs",
+    "colors": {
+      "black": { "ansi": 30, "hex": "#181a1f" },
+      "red": { "ansi": 31, "hex": "#f05a66" },
+      "green": { "ansi": 32, "hex": "#7bd88f" },
+      "yellow": { "ansi": 33, "hex": "#e6c07b" },
+      "blue": { "ansi": 34, "hex": "#61afef" },
+      "magenta": { "ansi": 35, "hex": "#c678dd" },
+      "cyan": { "ansi": 36, "hex": "#56b6c2" },
+      "white": { "ansi": 37, "hex": "#dcdfe4" }
+    }
+  }
+}
